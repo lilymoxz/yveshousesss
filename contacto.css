@@ -1,0 +1,146 @@
+/* Configuración General */
+:root {
+    --primario: #0a1a2f;    /* Azul elegante */
+    --acentuado: #b21f1f;   /* Toque de contraste */
+    --dorado: #fdbb2d;      /* Color de énfasis/botones */
+    --fondo: #f4f7f6;
+    --texto: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header y Navegación */
+header {
+    background: var(--primario);
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease; /* Hace que sea interactivo */
+}
+
+nav ul li a:hover {
+    background-color: var(--dorado);
+    color: var(--primario);
+    transform: translateY(-3px); /* Efecto de flotado */
+}
+
+/* Sección de Contactos */
+#contactos {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: var(--primario);
+    border-bottom: 2px solid var(--dorado);
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+/* Formulario Interactivo */
+form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Evita que el input se salga del contenedor */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primario);
+    box-shadow: 0 0 8px rgba(26, 42, 108, 0.2);
+}
+
+/* El Botón "Presionable" */
+input[type="submit"] {
+    background-color: var(--primario);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s, transform 0.1s;
+}
+
+input[type="submit"]:hover {
+    background-color: #2a408e;
+}
+
+input[type="submit"]:active {
+    transform: scale(0.98); /* Efecto de clic real */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #222;
+    color: #bbb;
+    margin-top: 40px;
+}
+
+footer a {
+    color: var(--dorado);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsivo para móviles */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}

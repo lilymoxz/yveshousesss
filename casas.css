@@ -1,0 +1,44 @@
+/* Se reutiliza la base del diseño */
+@import url('style.css');
+
+/* Estilo para la sección de Casas */
+#casas {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+#casas ul {
+    list-style: none;
+    padding: 0;
+}
+
+#casas li {
+    background-color: #ffffff;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #d4af37; /* Detalle dorado lateral */
+    transition: all 0.3s ease; /* Suaviza la transición de la sombra y movimiento */
+    cursor: pointer; /* Cambia el cursor para indicar que es funcional */
+}
+
+/* Efecto al pasar el mouse (funcional/presionable) */
+#casas li:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Sombra más intensa */
+    transform: translateY(-5px); /* Pequeño salto hacia arriba */
+}
+
+#casas h3 {
+    color: #0a1a2f; /* Azul oscuro */
+    margin-top: 0;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+
+#casas p {
+    color: #555;
+    margin-bottom: 0;
+}

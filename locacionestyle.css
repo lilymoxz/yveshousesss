@@ -1,0 +1,17 @@
+/* Se reutiliza la base del diseño */
+@import url('style.css');
+
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+ol li::marker {
+    color: #d4af37;
+    font-size: 1.2rem;
+}
